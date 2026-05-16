@@ -1,0 +1,10 @@
+fastapi[standard]
+sqlalchemy[asyncio]
+asyncpg
+alembic
+pydantic
+pydantic-settings
+langgraph
+google-genai
+python-multipart
+aiofiles
